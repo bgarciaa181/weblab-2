@@ -6,3 +6,6 @@ cp -v /vagrant/files/ns1.olimpo.test/192.168.57.dns /var/lib/bind
 
 systemctl restart named
 systemctl status named
+
+# curl para probar las restricciones desde el servidor DNS
+apt-get install -y curl

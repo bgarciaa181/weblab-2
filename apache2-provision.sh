@@ -18,6 +18,15 @@ a2ensite apolo.olimpo.test.conf
 a2ensite atenea.olimpo.test.conf
 
 #
+# Crear el usuario para la autenticación básica de /privado
+# (el fichero de contraseñas queda fuera del DocumentRoot)
+#
+
+htpasswd -cbB /etc/apache2/.htpasswd-apolo alumno usuario
+chown root:www-data /etc/apache2/.htpasswd-apolo
+chmod 640 /etc/apache2/.htpasswd-apolo
+
+#
 # Reiniciar el servicio
 #
 
